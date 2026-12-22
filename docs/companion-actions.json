@@ -1,0 +1,180 @@
+{
+  "format": "KosaEdit command recipes, not a Companion import",
+  "apiVersion": "0.4",
+  "baseURL": "http://REPLACE_WITH_MAC_IP:8088",
+  "method": "POST",
+  "uri": "/api/control",
+  "contentType": "application/json",
+  "headers": {
+    "Authorization": "Bearer REPLACE_WITH_PROJECT_TOKEN"
+  },
+  "buttons": [
+    {
+      "label": "ARM",
+      "body": {
+        "action": "arm"
+      }
+    },
+    {
+      "label": "DISARM",
+      "body": {
+        "action": "disarm"
+      }
+    },
+    {
+      "label": "RESUME",
+      "body": {
+        "action": "resume"
+      }
+    },
+    {
+      "label": "PLAY",
+      "body": {
+        "action": "play"
+      }
+    },
+    {
+      "label": "STOP",
+      "body": {
+        "action": "stop"
+      }
+    },
+    {
+      "label": "CAM 4 PROGRAM 1",
+      "body": {
+        "action": "camera",
+        "argument": 4,
+        "route": "program",
+        "index": 1
+      }
+    },
+    {
+      "label": "CAM 4 PREVIEW 1",
+      "body": {
+        "action": "camera",
+        "argument": 4,
+        "route": "preview",
+        "index": 1
+      }
+    },
+    {
+      "label": "CAM 4 PROGRAM 2",
+      "body": {
+        "action": "camera",
+        "argument": 4,
+        "route": "program",
+        "index": 2
+      }
+    },
+    {
+      "label": "CAM 4 AUX 2",
+      "body": {
+        "action": "camera",
+        "argument": 4,
+        "route": "aux",
+        "index": 2
+      }
+    },
+    {
+      "label": "NEXT SONG",
+      "body": {
+        "action": "next"
+      }
+    },
+    {
+      "label": "PREVIOUS SONG",
+      "body": {
+        "action": "previous"
+      }
+    },
+    {
+      "label": "SONG 2",
+      "body": {
+        "action": "select-song",
+        "argument": 2
+      }
+    },
+    {
+      "label": "SEEK 01:00:00:00",
+      "body": {
+        "action": "seek",
+        "timecode": "01:00:00:00"
+      }
+    },
+    {
+      "label": "NEXT MARKER",
+      "body": {
+        "action": "next-marker"
+      }
+    },
+    {
+      "label": "PREVIOUS MARKER",
+      "body": {
+        "action": "previous-marker"
+      }
+    },
+    {
+      "label": "REC START",
+      "body": {
+        "action": "record-start"
+      }
+    },
+    {
+      "label": "REC STOP",
+      "body": {
+        "action": "record-stop"
+      }
+    },
+    {
+      "label": "LTC START",
+      "body": {
+        "action": "ltc-start"
+      }
+    },
+    {
+      "label": "LTC STOP",
+      "body": {
+        "action": "ltc-stop"
+      }
+    },
+    {
+      "label": "MACRO 1",
+      "body": {
+        "action": "macro",
+        "argument": 0
+      }
+    }
+  ],
+  "companionModule": {
+    "name": "KosaEdit Control",
+    "version": "0.1.0",
+    "package": "output/companion/companion-module-kosaedit-control-0.1.0.tgz",
+    "minimumCompanionVersion": "4.1.4",
+    "feedbackEndpoint": "/api/feedback",
+    "feedbackVersion": 1,
+    "pollIntervalMs": 200,
+    "feedbacks": [
+      "armed",
+      "disarmed",
+      "paused",
+      "recording",
+      "capture_recording",
+      "ltc_following",
+      "ltc_signal",
+      "ltc_monitoring",
+      "switcher_connected",
+      "rehearsal",
+      "camera_on_output",
+      "output_managed",
+      "online",
+      "offline"
+    ],
+    "outputVariables": [
+      "program_1_camera",
+      "program_1_name",
+      "program_1_input",
+      "preview_1_camera",
+      "aux_2_camera"
+    ]
+  }
+}

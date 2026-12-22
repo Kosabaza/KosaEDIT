@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>KosaEdit</string>
+	<key>CFBundleDisplayName</key>
+	<string>KosaEdit</string>
+	<key>CFBundleIdentifier</key>
+	<string>pl.kosa.KosaEdit</string>
+	<key>CFBundleExecutable</key>
+	<string>KosaEdit</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.12.1</string>
+	<key>CFBundleVersion</key>
+	<string>38</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>KosaEdit uses selected audio inputs for LTC synchronization and recording capture audio.</string>
+	<key>NSCameraUseContinuityCameraDeviceType</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>KosaEdit uses your selected camera or capture card for local preview and video recording.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>KosaEdit connects to your switcher and provides operator views on your local network.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_kosaedit._tcp</string>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>pl.kosa.kosaedit</string>
+			<key>UTTypeDescription</key>
+			<string>KosaEdit project</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.json</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>kosaedit</string>
+				</array>
+				<key>public.mime-type</key>
+				<string>application/vnd.kosa.kosaedit+json</string>
+			</dict>
+		</dict>
+	</array>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>KosaEdit project</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>pl.kosa.kosaedit</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleIconFile</key>
+	<string>KosaEditIcon.icns</string>
+</dict>
+</plist>

@@ -1,0 +1,22 @@
+{
+  "name": "companion-module-kosaedit-control",
+  "version": "0.4.1",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "companion-module-check",
+    "package": "companion-module-build"
+  },
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": "^22.18"
+  },
+  "dependencies": {
+    "@companion-module/base": "1.12.1"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "2.4.0"
+  },
+  "packageManager": "pnpm@10.17.1"
+}

@@ -1,0 +1,7 @@
+*.pdf binary
+*.png binary
+*.icns binary
+*.tgz binary
+*.xz binary
+Vendor/FFmpeg/bin/ffmpeg binary
+Vendor/FFmpeg/bin/ffprobe binary

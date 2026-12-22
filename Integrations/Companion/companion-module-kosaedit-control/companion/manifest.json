@@ -1,0 +1,32 @@
+{
+  "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+  "id": "kosaedit-control",
+  "name": "KosaEdit Control",
+  "shortname": "kosaedit",
+  "description": "Camera description favorites, review queue and cue editing with live switcher feedback",
+  "version": "0.4.1",
+  "license": "MIT",
+  "repository": "",
+  "bugs": "",
+  "maintainers": [
+    {
+      "name": "KosaEdit"
+    }
+  ],
+  "runtime": {
+    "type": "node22",
+    "api": "nodejs-ipc",
+    "apiVersion": "0.0.0",
+    "entrypoint": "../src/main.js"
+  },
+  "legacyIds": [],
+  "manufacturer": "KosaEdit",
+  "products": [
+    "KosaEdit"
+  ],
+  "keywords": [
+    "ATEM",
+    "LTC",
+    "Timeline"
+  ]
+}
